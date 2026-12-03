@@ -2,6 +2,20 @@
 
 Prototipo web adaptable para comparar **Uber, Cabify, Bolt y FreeNow** en Madrid. HTML, CSS y JavaScript sin dependencias, fuentes externas ni descargas.
 
+## Demo publicada
+
+Abre **https://octobooth-3.github.io/comparador-movilidad-madrid-demo/** desde el móvil o el ordenador.
+
+La demo se publica con GitHub Pages desde la raíz de `main` del repositorio público [octobooth-3/comparador-movilidad-madrid-demo](https://github.com/octobooth-3/comparador-movilidad-madrid-demo). El repositorio original permanece privado: su plan no permite Pages para repositorios privados. La publicación no añade integraciones reales ni almacenamiento de datos.
+
+Para actualizar la demo desde este checkout, con los cambios revisados y confirmados en Git:
+
+```sh
+git push demo HEAD:main
+```
+
+El remoto `demo` debe apuntar a `https://github.com/octobooth-3/comparador-movilidad-madrid-demo.git`. GitHub Pages vuelve a desplegar al actualizar `main`; puede tardar unos minutos. Comprueba la URL después de cada despliegue.
+
 ## Abrir y usar
 
 Abre `index.html` directamente en un navegador moderno. No requiere instalación, servidor, conexión a Internet ni claves API.
